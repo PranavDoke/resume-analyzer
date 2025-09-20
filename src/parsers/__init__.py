@@ -1,0 +1,1 @@
+# Parser modules for text extraction from resumes and job descriptions
